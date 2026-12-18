@@ -1,0 +1,52 @@
+{
+  "types": {
+    "equipment": {
+      "meaning": "Item físico identificado que pode ser submetido a verificações."
+    },
+    "verification": {
+      "meaning": "Registro do resultado de uma verificação realizada em um equipamento; não é calibração."
+    },
+    "evidence": {
+      "meaning": "Referência a uma evidência documental associada a um registro existente."
+    }
+  },
+  "records": [
+    {
+      "id": "eq-demo-01",
+      "type": "equipment",
+      "data": {
+        "name": "Balança fictícia A",
+        "serial": "DEMO-001"
+      },
+      "links": []
+    },
+    {
+      "id": "acf813c6-efc6-410e-b724-3c44c2fee631",
+      "type": "verification",
+      "data": {
+        "performed_on": "2026-12-18",
+        "result": "Aprovada em ensaio fictício"
+      },
+      "links": [
+        {
+          "relation": "verifies",
+          "target": "eq-demo-01"
+        }
+      ]
+    },
+    {
+      "id": "ef852e0c-96d0-4747-84b1-bf369cf0e3c8",
+      "type": "evidence",
+      "data": {
+        "document_ref": "EVIDENCIA-DEMO-01",
+        "description": "Documento fictício de comprovação"
+      },
+      "links": [
+        {
+          "relation": "documents",
+          "target": "acf813c6-efc6-410e-b724-3c44c2fee631"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+REINÍCIO: apresentação ausente; memória legível.
+FORMULÁRIO HTML REAL: /submit ['result', 'performed_on', 'link:verifies']
+NOVO REGISTRO: {"id": "acf813c6-efc6-410e-b724-3c44c2fee631", "type": "verification", "data": {"performed_on": "2026-12-18", "result": "Aprovada em ensaio fictício"}, "links": [{"relation": "verifies", "target": "eq-demo-01"}]}
+PERSISTÊNCIA: HTTP = disco; registros anteriores preservados; sem tela persistida.

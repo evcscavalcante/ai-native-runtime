@@ -111,3 +111,32 @@ Compartilhamento entre obras ou empresas não é porta aberta: é empréstimo
 registrado como fato nos dois lados, quem compartilhou o quê, com quem,
 quando e até quando, de forma assinada e verificável. Deve dar para
 reconstruir quem viu o quê.
+
+## Como regra, limite e critério se implementam
+
+Registrado em 2026-12-18 a partir de pergunta do proprietário.
+
+Regra não se implementa, se deposita:
+
+1. **A fonte é o documento que já existe** — formulário, critério,
+   especificação do contrato, norma adotada, revisão vigente. Entra no
+   arquivo da obra como fato, com origem, data e vigência. Ninguém traduz
+   para código nem configuração (experimento 007).
+2. **A arquivista lê e opera** — recupera o documento aplicável à obra, à
+   data e ao tipo de ensaio, confere campos, calcula, aplica o critério.
+3. **A decisão fica registrada com o porquê** — documento usado, revisão,
+   valores, cálculo e critério. Aprovação sem rastro da regra aplicada é
+   opinião, não registro.
+4. **Mudança de regra é fato novo** — revisão nova entra com vigência; o
+   passado continua julgado pela regra da época. Nada é reescrito.
+5. **Comparação numérica tem conferência determinística fina** — a
+   interpretação escolhe a regra; a máquina confere o número, para o erro
+   de conta não depender de probabilidade.
+
+Fragilidades: documento ambíguo ou contraditório exige pergunta, não
+chute, como comportamento garantido; critério que vive só na cabeça de
+alguém, sem documento, será inferido do padrão e pode errar; regra que
+muda toda semana exige disciplina de vigência.
+
+O trabalho que some é traduzir documento para código a cada mudança. O
+trabalho que aparece é manter os documentos da obra íntegros e vigentes.

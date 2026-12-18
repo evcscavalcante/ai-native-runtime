@@ -1,0 +1,13 @@
+{
+  "title": "Histórico e evidências da balança",
+  "sections": [
+    {"title":"Balança fictícia A","lines":["DEMO-001 · equipamento físico"]},
+    {"title":"Histórico de verificações","lines":["18/12/2026 — Aprovada em ensaio fictício (verificação, não calibração)"]}
+  ],
+  "form":{
+    "title":"Vincular evidência à verificação",
+    "type":"evidence",
+    "fields":[{"key":"document_ref","label":"Referência do documento"},{"key":"description","label":"Descrição da evidência"}],
+    "links":[{"relation":"documents","label":"Verificação relacionada","options":[{"id":"acf813c6-efc6-410e-b724-3c44c2fee631","label":"Verificação de 18/12/2026: Aprovada em ensaio fictício"}]}]
+  }
+}

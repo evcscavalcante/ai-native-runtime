@@ -1,0 +1,94 @@
+{
+    "domain": "biblioteca-ficticia",
+    "entities": {
+        "emprestimo": {
+            "fields": [
+                "livro_id",
+                "leitor_id",
+                "devolucao_prevista"
+            ],
+            "initial_state": "aberto",
+            "relations": {
+                "leitor_id": "leitor",
+                "livro_id": "livro"
+            },
+            "states": [
+                "aberto",
+                "devolvido"
+            ],
+            "transitions": {
+                "aberto": [
+                    "devolvido"
+                ],
+                "devolvido": []
+            }
+        },
+        "leitor": {
+            "fields": [
+                "nome",
+                "suspenso_ate"
+            ],
+            "initial_state": "ativo",
+            "states": [
+                "ativo"
+            ],
+            "transitions": {
+                "ativo": []
+            }
+        },
+        "livro": {
+            "fields": [
+                "titulo"
+            ],
+            "initial_state": "disponivel",
+            "states": [
+                "disponivel",
+                "emprestado"
+            ],
+            "transitions": {
+                "disponivel": [
+                    "emprestado"
+                ],
+                "emprestado": [
+                    "disponivel"
+                ]
+            }
+        }
+    },
+    "permissions": {
+        "create": [
+            "atendente",
+            "bibliotecario"
+        ],
+        "transition:emprestimo:devolvido": [
+            "bibliotecario"
+        ],
+        "update": [
+            "atendente",
+            "bibliotecario"
+        ]
+    },
+    "roles": [
+        "atendente",
+        "bibliotecario"
+    ],
+    "rules": [
+        {
+            "date_field": "suspenso_ate",
+            "entity": "emprestimo",
+            "id": "leitor-nao-suspenso",
+            "message": "Empr\u00e9stimo bloqueado: leitor suspenso na data.",
+            "on": "create",
+            "related_entity": "leitor",
+            "type": "require_related_date_not_future",
+            "via_field": "leitor_id"
+        },
+        {
+            "entity": "emprestimo",
+            "id": "emprestimo-devolvido-imutavel",
+            "message": "Empr\u00e9stimo devolvido \u00e9 imut\u00e1vel.",
+            "state": "devolvido",
+            "type": "immutable_in_state"
+        }
+    ]
+}

@@ -1,0 +1,206 @@
+{
+ "domain": "laboratorio-ficticio",
+ "entities": {
+  "amostra": {
+   "fields": [
+    "codigo"
+   ],
+   "initial_state": "recebida",
+   "states": [
+    "recebida",
+    "em_ensaio",
+    "concluida"
+   ],
+   "transitions": {
+    "concluida": [],
+    "em_ensaio": [
+     "concluida"
+    ],
+    "recebida": [
+     "em_ensaio"
+    ]
+   }
+  },
+  "calibracao": {
+   "fields": [
+    "equipamento_id",
+    "validade"
+   ],
+   "initial_state": "vigente",
+   "relations": {
+    "equipamento_id": "equipamento"
+   },
+   "states": [
+    "vigente",
+    "vencida"
+   ],
+   "transitions": {
+    "vencida": [],
+    "vigente": [
+     "vencida"
+    ]
+   }
+  },
+  "ensaio": {
+   "fields": [
+    "amostra_id",
+    "equipamento_id",
+    "operador_id",
+    "resultado"
+   ],
+   "initial_state": "rascunho",
+   "relations": {
+    "amostra_id": "amostra",
+    "equipamento_id": "equipamento",
+    "operador_id": "operador"
+   },
+   "states": [
+    "rascunho",
+    "executado",
+    "assinado"
+   ],
+   "transitions": {
+    "assinado": [],
+    "executado": [
+     "assinado"
+    ],
+    "rascunho": [
+     "executado"
+    ]
+   }
+  },
+  "equipamento": {
+   "fields": [
+    "nome",
+    "serial"
+   ],
+   "initial_state": "ativo",
+   "states": [
+    "ativo",
+    "inativo"
+   ],
+   "transitions": {
+    "ativo": [
+     "inativo"
+    ],
+    "inativo": [
+     "ativo"
+    ]
+   }
+  },
+  "operador": {
+   "fields": [
+    "nome",
+    "papel"
+   ],
+   "initial_state": "ativo",
+   "states": [
+    "ativo"
+   ],
+   "transitions": {
+    "ativo": []
+   }
+  },
+  "registro": {
+   "fields": [
+    "ensaio_id",
+    "conteudo"
+   ],
+   "initial_state": "aberto",
+   "relations": {
+    "ensaio_id": "ensaio"
+   },
+   "states": [
+    "aberto",
+    "assinado"
+   ],
+   "transitions": {
+    "aberto": [
+     "assinado"
+    ],
+    "assinado": []
+   }
+  },
+  "verificacao": {
+   "fields": [
+    "equipamento_id",
+    "validade"
+   ],
+   "initial_state": "vigente",
+   "relations": {
+    "equipamento_id": "equipamento"
+   },
+   "states": [
+    "vigente",
+    "vencida"
+   ],
+   "transitions": {
+    "vencida": [],
+    "vigente": [
+     "vencida"
+    ]
+   }
+  }
+ },
+ "permissions": {
+  "create": [
+   "laboratorista",
+   "encarregado"
+  ],
+  "transition:ensaio:assinado": [
+   "encarregado"
+  ],
+  "transition:registro:assinado": [
+   "encarregado"
+  ],
+  "update": [
+   "laboratorista",
+   "encarregado"
+  ]
+ },
+ "roles": [
+  "laboratorista",
+  "encarregado",
+  "fiscal"
+ ],
+ "rules": [
+  {
+   "date_field": "validade",
+   "entity": "ensaio",
+   "id": "calibracao-vigente-para-ensaio",
+   "message": "Ensaio bloqueado: equipamento sem calibração vigente na data.",
+   "on": "transition",
+   "related_entity": "calibracao",
+   "related_fk": "equipamento_id",
+   "to_state": "executado",
+   "type": "require_related_record_not_expired",
+   "via_field": "equipamento_id"
+  },
+  {
+   "entity": "registro",
+   "id": "registro-assinado-imutavel",
+   "message": "Registro assinado é imutável.",
+   "state": "assinado",
+   "type": "immutable_in_state"
+  },
+  {
+   "entity": "ensaio",
+   "id": "ensaio-assinado-imutavel",
+   "message": "Ensaio assinado é imutável.",
+   "state": "assinado",
+   "type": "immutable_in_state"
+  },
+  {
+   "id": "verificacao-vigente-para-ensaio",
+   "type": "require_related_record_not_expired",
+   "on": "transition",
+   "entity": "ensaio",
+   "to_state": "executado",
+   "via_field": "equipamento_id",
+   "related_entity": "verificacao",
+   "related_fk": "equipamento_id",
+   "date_field": "validade",
+   "message": "Ensaio bloqueado: equipamento sem verificação vigente na data."
+  }
+ ]
+}

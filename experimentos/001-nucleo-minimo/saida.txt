@@ -1,0 +1,36 @@
+
+== massa sintética ==
+9 registros criados só via operações genéricas do núcleo
+
+== (a) equipamentos com calibração vencida ==
+[["Balança fictícia B", ["2026-01-31"]]]
+
+== (b) ensaio com calibração vencida ==
+BLOQUEADO -> Ensaio bloqueado: equipamento sem calibração vigente na data. (regra calibracao-vigente-para-ensaio)
+
+== permissão de assinatura ==
+RECUSADO -> Papel 'laboratorista' sem permissão para 'transition:ensaio:assinado'. Permitidos: ['encarregado']
+
+== assinatura ==
+registro assinado, content_hash=aa3a1711b3dd61eb...
+
+== (c) alterar registro assinado ==
+RECUSADO -> Registro assinado é imutável. (regra registro-assinado-imutavel); conteúdo preservado: resultado fictício 12.3
+
+== (d) regra nova só no modelo ==
+BLOQUEADO -> Ensaio bloqueado: equipamento sem verificação vigente na data. (regra verificacao-vigente-para-ensaio)
+
+== (d) núcleo alterado? ==
+hash antes=f41640d72bba depois=f41640d72bba iguais=True
+
+== (e) reinício em processo novo ==
+registros 11 eventos 14 cadeia_integra True
+registro_assinado [('assinado', 'resultado fictício 12.3')]
+
+== (f) biblioteca: leitor suspenso ==
+BLOQUEADO -> Empréstimo bloqueado: leitor suspenso na data. (regra leitor-nao-suspenso)
+
+== (f) biblioteca: alterar devolvido ==
+RECUSADO -> Empréstimo devolvido é imutável. (regra emprestimo-devolvido-imutavel); cadeia_integra=True
+
+TEMPO_TOTAL_SEGUNDOS=0.050

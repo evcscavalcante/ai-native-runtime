@@ -1,0 +1,24 @@
+{
+  "data_de_hoje": "2026-12-18",
+  "pessoas": [
+    {"id":"p1","nome":"Ana","funcao":"laboratorista","treinamentos":[{"nome":"compactacao","valido_ate":"2027-03-01"}]},
+    {"id":"p2","nome":"Bruno","funcao":"encarregado","treinamentos":[{"nome":"compactacao","valido_ate":"2026-01-15"}]},
+    {"id":"p3","nome":"Carla","funcao":"fiscalizacao","treinamentos":[]}
+  ],
+  "equipamentos": [
+    {"id":"e1","nome":"Prensa hidraulica PH-01","calibracoes":[{"data":"2026-06-10","valida_ate":"2027-06-10"}]},
+    {"id":"e2","nome":"Balanca BL-07","calibracoes":[{"data":"2025-11-02","valida_ate":"2026-11-02"}]},
+    {"id":"e3","nome":"Estufa ES-02","calibracoes":[{"data":"2026-12-01","valida_ate":"2027-12-01"}]}
+  ],
+  "amostras": [
+    {"id":"a1","codigo":"AM-001","obra":"Obra Demonstrativa Serra Azul","coletada_em":"2026-12-15","coletada_por":"p1"},
+    {"id":"a2","codigo":"AM-002","obra":"Obra Demonstrativa Serra Azul","coletada_em":"2026-12-17","coletada_por":"p2"}
+  ],
+  "ensaios": [
+    {"id":"t1","tipo":"compactacao","amostra":"a1","equipamentos":["e1","e3"],"executado_por":"p1","data":"2026-12-16","resultado":{"umidade_otima_pct":12.4,"densidade_maxima":1.92},"assinaturas":[{"por":"p1","em":"2026-12-16"}]},
+    {"id":"t2","tipo":"compactacao","amostra":"a2","equipamentos":["e1","e2"],"executado_por":"p1","data":"2026-12-18","resultado":null,"assinaturas":[]}
+  ],
+  "registros_assinados": [
+    {"id":"r1","refere_se_a":"t1","assinado_por":"p2","em":"2026-12-17","conteudo_congelado":true}
+  ]
+}

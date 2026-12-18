@@ -1,0 +1,354 @@
+{
+    "domain": "laboratorio-ficticio-20-regras",
+    "entities": {
+        "amostra": {
+            "fields": [
+                "codigo",
+                "obra",
+                "data_coleta"
+            ],
+            "initial_state": "recebida",
+            "states": [
+                "recebida",
+                "em_ensaio",
+                "concluida"
+            ],
+            "transitions": {
+                "concluida": [],
+                "em_ensaio": [
+                    "concluida"
+                ],
+                "recebida": [
+                    "em_ensaio"
+                ]
+            }
+        },
+        "calibracao": {
+            "fields": [
+                "equipamento_id",
+                "validade"
+            ],
+            "initial_state": "vigente",
+            "relations": {
+                "equipamento_id": "equipamento"
+            },
+            "states": [
+                "vigente",
+                "vencida"
+            ],
+            "transitions": {
+                "vencida": [],
+                "vigente": [
+                    "vencida"
+                ]
+            }
+        },
+        "ensaio": {
+            "fields": [
+                "amostra_id",
+                "equipamento_id",
+                "operador_id",
+                "resultado",
+                "temperatura",
+                "ocorrencia",
+                "justificativa",
+                "executado_por",
+                "massa_umida",
+                "massa_seca",
+                "umidade",
+                "massa",
+                "volume",
+                "densidade"
+            ],
+            "initial_state": "rascunho",
+            "relations": {
+                "amostra_id": "amostra",
+                "equipamento_id": "equipamento",
+                "operador_id": "operador"
+            },
+            "states": [
+                "rascunho",
+                "executado",
+                "aprovado",
+                "assinado"
+            ],
+            "transitions": {
+                "aprovado": [
+                    "assinado"
+                ],
+                "assinado": [],
+                "executado": [
+                    "aprovado"
+                ],
+                "rascunho": [
+                    "executado"
+                ]
+            }
+        },
+        "equipamento": {
+            "fields": [
+                "nome",
+                "serial"
+            ],
+            "initial_state": "ativo",
+            "states": [
+                "ativo",
+                "inativo"
+            ],
+            "transitions": {
+                "ativo": [
+                    "inativo"
+                ],
+                "inativo": [
+                    "ativo"
+                ]
+            }
+        },
+        "leitura": {
+            "fields": [
+                "ensaio_id",
+                "valor"
+            ],
+            "initial_state": "registrada",
+            "relations": {
+                "ensaio_id": "ensaio"
+            },
+            "states": [
+                "registrada"
+            ],
+            "transitions": {
+                "registrada": []
+            }
+        },
+        "operador": {
+            "fields": [
+                "nome"
+            ],
+            "initial_state": "ativo",
+            "states": [
+                "ativo"
+            ],
+            "transitions": {
+                "ativo": []
+            }
+        },
+        "registro": {
+            "fields": [
+                "ensaio_id",
+                "conteudo"
+            ],
+            "initial_state": "aberto",
+            "relations": {
+                "ensaio_id": "ensaio"
+            },
+            "states": [
+                "aberto",
+                "assinado"
+            ],
+            "transitions": {
+                "aberto": [
+                    "assinado"
+                ],
+                "assinado": []
+            }
+        },
+        "treinamento": {
+            "fields": [
+                "operador_id",
+                "validade"
+            ],
+            "initial_state": "vigente",
+            "relations": {
+                "operador_id": "operador"
+            },
+            "states": [
+                "vigente",
+                "vencido"
+            ],
+            "transitions": {
+                "vencido": [],
+                "vigente": [
+                    "vencido"
+                ]
+            }
+        }
+    },
+    "permissions": {
+        "create": [
+            "laboratorista",
+            "encarregado"
+        ],
+        "transition:ensaio:assinado": [
+            "encarregado"
+        ],
+        "transition:registro:assinado": [
+            "encarregado"
+        ],
+        "update": [
+            "laboratorista",
+            "encarregado"
+        ]
+    },
+    "roles": [
+        "laboratorista",
+        "encarregado",
+        "fiscal"
+    ],
+    "rules": [
+        {
+            "date_field": "validade",
+            "entity": "ensaio",
+            "id": "r01-calibracao-vigente",
+            "message": "Ensaio bloqueado: equipamento sem calibra\u00e7\u00e3o vigente.",
+            "on": "transition",
+            "override": {
+                "roles": [
+                    "encarregado"
+                ]
+            },
+            "related_entity": "calibracao",
+            "related_fk": "equipamento_id",
+            "to_state": "executado",
+            "type": "require_related_record_not_expired",
+            "via_field": "equipamento_id"
+        },
+        {
+            "date_field": "validade",
+            "entity": "ensaio",
+            "id": "r02-treinamento-vigente",
+            "message": "Ensaio bloqueado: operador sem treinamento vigente.",
+            "on": "transition",
+            "related_entity": "treinamento",
+            "related_fk": "operador_id",
+            "to_state": "executado",
+            "type": "require_related_record_not_expired",
+            "via_field": "operador_id"
+        },
+        {
+            "entity": "registro",
+            "id": "r03-registro-assinado-imutavel",
+            "message": "Registro assinado \u00e9 imut\u00e1vel.",
+            "state": "assinado",
+            "type": "immutable_in_state"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "rel_equipamento_id_state == 'ativo'",
+            "id": "r06-equipamento-ativo",
+            "message": "Ensaio bloqueado: equipamento inativo.",
+            "on": "transition",
+            "to_state": "executado",
+            "type": "require_expression"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "90 <= resultado <= 110",
+            "id": "r07-faixa-aceitacao",
+            "message": "Aprova\u00e7\u00e3o bloqueada: resultado fora da faixa de aceita\u00e7\u00e3o 90\u2013110.",
+            "on": "transition",
+            "to_state": "aprovado",
+            "type": "require_expression"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "(not ocorrencia) or non_empty(justificativa)",
+            "id": "r08-justificativa-ocorrencia",
+            "message": "Assinatura bloqueada: ocorr\u00eancia sem justificativa.",
+            "on": "transition",
+            "to_state": "assinado",
+            "type": "require_expression"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "actor_id != executado_por",
+            "id": "r09-segregacao",
+            "message": "Aprova\u00e7\u00e3o bloqueada: quem executou n\u00e3o pode aprovar.",
+            "on": "transition",
+            "to_state": "aprovado",
+            "type": "require_expression"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "days_between(rel_amostra_id_data_coleta, today) <= 7",
+            "id": "r10-prazo-amostra",
+            "message": "Ensaio bloqueado: amostra coletada h\u00e1 mais de 7 dias.",
+            "on": "transition",
+            "override": {
+                "roles": [
+                    "encarregado"
+                ]
+            },
+            "to_state": "executado",
+            "type": "require_expression"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "15 <= temperatura <= 30",
+            "id": "r11-temperatura-ambiente",
+            "message": "Ensaio bloqueado: temperatura ambiente fora de 15\u201330 \u00b0C.",
+            "on": "transition",
+            "to_state": "executado",
+            "type": "require_expression"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "(massa_umida - massa_seca) / massa_seca * 100",
+            "field": "umidade",
+            "id": "r12-umidade-derivada",
+            "type": "derived_field"
+        },
+        {
+            "entity": "ensaio",
+            "expression": "massa / volume",
+            "field": "densidade",
+            "id": "r13-densidade-derivada",
+            "type": "derived_field"
+        },
+        {
+            "entity": "amostra",
+            "field": "codigo",
+            "id": "r14-unicidade-codigo-amostra",
+            "message": "C\u00f3digo de amostra j\u00e1 existe nesta obra.",
+            "on": "create",
+            "scope": [
+                "obra"
+            ],
+            "type": "unique_field"
+        },
+        {
+            "entity": "equipamento",
+            "field": "serial",
+            "id": "r15-unicidade-serial",
+            "message": "Serial de equipamento j\u00e1 cadastrado.",
+            "on": "create",
+            "scope": [],
+            "type": "unique_field"
+        },
+        {
+            "entity": "ensaio",
+            "id": "r16-minimo-leituras",
+            "message": "Aprova\u00e7\u00e3o bloqueada: menos de 3 leituras registradas.",
+            "metric": "count",
+            "min_value": 3,
+            "on": "transition",
+            "related_entity": "leitura",
+            "related_fk": "ensaio_id",
+            "to_state": "aprovado",
+            "type": "require_related_aggregate"
+        },
+        {
+            "entity": "ensaio",
+            "field": "valor",
+            "id": "r17-media-leituras",
+            "max_value": 110,
+            "message": "Aprova\u00e7\u00e3o bloqueada: m\u00e9dia das leituras fora de 90\u2013110.",
+            "metric": "avg",
+            "min_value": 90,
+            "on": "transition",
+            "related_entity": "leitura",
+            "related_fk": "ensaio_id",
+            "to_state": "aprovado",
+            "type": "require_related_aggregate"
+        }
+    ]
+}

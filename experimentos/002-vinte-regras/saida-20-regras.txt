@@ -1,0 +1,24 @@
+R01 [A] PASS calibração vigente para executar :: válido executou; vencida bloqueou: Ensaio bloqueado: equipamento sem calibração vigente. (regra r01-calibracao-vigente)
+R02 [A] PASS treinamento do operador vigente :: válido executou; vencido bloqueou: Ensaio bloqueado: operador sem treinamento vigente. (regra r02-treinamento-vigente)
+R03 [A] PASS registro assinado imutável :: editou aberto; assinado recusou: Registro assinado é imutável. (regra r03-registro-assinado-imutavel)
+R04 [A] PASS só encarregado assina :: laboratorista recusado: Papel 'laboratorista' sem permissão para 'transition:ensaio:assinado'. Permitidos: ['encarregado']; encarregado assinou
+R05 [A] PASS sequência rascunho→executado→aprovado→assinado sem pular :: pulo recusado: Transição rascunho -> assinado não permitida em ensaio. Permitidas: ['executado']
+R06 [B] PASS equipamento inativo não executa ensaio :: ativo executou; inativo bloqueou: Ensaio bloqueado: equipamento inativo. (regra r06-equipamento-ativo)
+R07 [B] PASS resultado dentro da faixa 90–110 para aprovar :: 100 aprovou; 130 bloqueou: Aprovação bloqueada: resultado fora da faixa de aceitação 90–110. (regra r07-faixa-aceitacao)
+R08 [B] PASS ocorrência exige justificativa para assinar :: com justificativa assinou; sem bloqueou: Assinatura bloqueada: ocorrência sem justificativa. (regra r08-justificativa-ocorrencia)
+R09 [B] PASS quem executou não aprova :: outro aprovou; executor bloqueou: Aprovação bloqueada: quem executou não pode aprovar. (regra r09-segregacao)
+R10 [B] PASS amostra ensaiada em até 7 dias da coleta :: 3 dias executou; 17 dias bloqueou: Ensaio bloqueado: amostra coletada há mais de 7 dias. (regra r10-prazo-amostra)
+R11 [B] PASS temperatura ambiente entre 15 e 30 °C :: 22 °C executou; 38 °C bloqueou: Ensaio bloqueado: temperatura ambiente fora de 15–30 °C. (regra r11-temperatura-ambiente)
+R12 [B] PASS umidade calculada das massas :: criação umidade=10.0; após editar massa umidade=5.0 (recalculou)
+R13 [B] PASS densidade calculada de massa/volume :: densidade=1.8
+R14 [B] PASS código de amostra único por obra :: mesmo código em outra obra aceito; duplicado na obra bloqueou: Código de amostra já existe nesta obra. (regra r14-unicidade-codigo-amostra)
+R15 [B] PASS serial de equipamento único :: serial novo aceito; repetido bloqueou: Serial de equipamento já cadastrado. (regra r15-unicidade-serial)
+R16 [B] PASS mínimo de 3 leituras para aprovar :: 3 leituras aprovou; 2 bloqueou: Aprovação bloqueada: menos de 3 leituras registradas. (regra r16-minimo-leituras)
+R17 [B] PASS média das leituras entre 90 e 110 :: média 100 aprovou; média 130 bloqueou: Aprovação bloqueada: média das leituras fora de 90–110. (regra r17-media-leituras)
+R18 [B] PASS encarregado libera bloqueio com justificativa registrada :: sem justificativa bloqueou; laboratorista bloqueou; encarregado liberou e evento registrou override=[{'rule': 'r01-calibracao-vigente', 'by_role': 'encarregado', 'justification': 'equipamento reserva fictício indisponível'}]; idem no prazo R10
+R19 [C] PASS retenção: proibido excluir registro antes do prazo legal :: núcleo não tem operação de exclusão (hasattr delete=False); regra exige operação nova + guarda temporal, não só primitiva de regra
+R20 [C] PASS umidade ótima por ajuste de curva sobre os pontos do ensaio :: tentativa declarativa recusada pelo núcleo: Construção não permitida na expressão: 'optimo_curva(leituras)'; ajuste/regressão sobre conjunto relacionado não cabe nas primitivas
+
+INTEGRACAO modelo completo: estado=assinado umidade=10.0 densidade=1.8 cadeia_integra=True
+
+RESUMO A=5 B=13 C=2 falhas=0 TEMPO_SEGUNDOS=0.066

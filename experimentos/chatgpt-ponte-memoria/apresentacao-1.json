@@ -1,0 +1,17 @@
+{
+  "title": "Verificações de equipamentos",
+  "sections": [
+    {"title":"Equipamentos disponíveis","lines":["Balança fictícia A · DEMO-001"]}
+  ],
+  "form": {
+    "title": "Registrar uma verificação",
+    "type": "verification",
+    "fields": [
+      {"key":"result","label":"Resultado observado"},
+      {"key":"performed_on","label":"Data da verificação"}
+    ],
+    "links": [
+      {"relation":"verifies","label":"Equipamento verificado","options":[{"id":"eq-demo-01","label":"Balança fictícia A"}]}
+    ]
+  }
+}

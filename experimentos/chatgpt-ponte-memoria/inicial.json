@@ -1,0 +1,10 @@
+{
+  "types": {
+    "equipment": {"meaning": "Item físico identificado que pode ser submetido a verificações."},
+    "verification": {"meaning": "Registro do resultado de uma verificação realizada em um equipamento; não é calibração."},
+    "evidence": {"meaning": "Referência a uma evidência documental associada a um registro existente."}
+  },
+  "records": [
+    {"id": "eq-demo-01", "type": "equipment", "data": {"name": "Balança fictícia A", "serial": "DEMO-001"}, "links": []}
+  ]
+}

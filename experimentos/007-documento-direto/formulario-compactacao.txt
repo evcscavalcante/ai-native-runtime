@@ -1,0 +1,19 @@
+LABORATÓRIO DEMONSTRAÇÃO — CONTROLE TECNOLÓGICO
+Formulário F-014 — Ensaio de compactação e umidade in situ
+Revisão 03, vigente desde 01/11/2026. Substitui a revisão 02.
+
+Campos obrigatórios: obra, amostra, data, executante, equipamento de pesagem,
+umidade ótima de laboratório (%), umidade in situ (%), densidade seca in situ (g/cm³),
+densidade seca máxima de laboratório (g/cm³).
+
+Critério de aceitação (revisão 03):
+- Grau de compactação = densidade seca in situ / densidade seca máxima x 100.
+  Aceito se maior ou igual a 95%.
+- Desvio de umidade = umidade in situ - umidade ótima.
+  Aceito se entre -2,0 e +2,0 pontos percentuais, inclusive.
+- Resultado final APROVADO somente se os dois critérios forem atendidos.
+  Valor exatamente no limite é aceito.
+
+Observação: a revisão 02 exigia grau de compactação maior ou igual a 92% e
+desvio de umidade entre -3,0 e +3,0. Ensaios a partir de 01/11/2026 usam a
+revisão 03.

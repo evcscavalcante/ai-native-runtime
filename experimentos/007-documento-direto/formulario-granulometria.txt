@@ -1,0 +1,13 @@
+LABORATÓRIO DEMONSTRAÇÃO — CONTROLE TECNOLÓGICO
+Formulário F-021 — Granulometria de agregado graúdo
+Revisão 01, vigente desde 01/06/2026.
+
+Campos obrigatórios: obra, amostra, data, executante, massa total seca (g),
+massa retida na peneira 19 mm (g), massa retida na peneira 9,5 mm (g).
+
+Critério de aceitação:
+- Percentual passante na peneira 19 mm = (massa total - massa retida 19 mm) / massa total x 100.
+  Aceito se entre 90% e 100%, inclusive.
+- Percentual passante na peneira 9,5 mm = (massa total - massa retida 19 mm - massa retida 9,5 mm) / massa total x 100.
+  Aceito se entre 40% e 70%, inclusive.
+- Resultado final APROVADO somente se os dois critérios forem atendidos.

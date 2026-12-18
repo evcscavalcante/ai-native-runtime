@@ -84,3 +84,30 @@ sistema passa a ser ensinar a arquivista, não publicar versão nova.
 Próximo: experimento do degrau 2, a arquivista recebendo fatos novos e
 conferindo na entrada, incluindo fato que deve ser recusado e fato ambíguo
 que deve gerar pergunta em vez de gravação calada.
+
+## Várias obras, logins e compartilhamento
+
+Registrado em 2026-12-18 a partir de pergunta do proprietário.
+
+Divisão de responsabilidade:
+
+- **Cofre (determinístico):** identidade e autenticação, isolamento entre
+  obras, permissão de acesso, integridade e histórico. Identidade não se
+  interpreta: se a arquivista "achar" que alguém é o encarregado, o arquivo
+  perde o valor. Permissão errada para o lado permissivo não tem retificação,
+  porque o dado já foi visto.
+- **Arquivista (interpretação):** significado, conferência de elegibilidade,
+  documento e decisão, sempre dentro do que o cofre liberou para aquela
+  pessoa e naquela obra.
+
+Cada obra é um arquivo separado, com seus fatos, pessoas, formulários e
+critérios, que já existem na realidade dela (contrato, especificação, norma).
+Outra obra, outro formulário e outra revisão, sem programar a diferença.
+O risco é vazamento de contexto: aplicar o critério da obra A num ensaio da
+obra B. O isolamento por arquivo, com interpretação restrita aos documentos
+daquela obra, é a defesa.
+
+Compartilhamento entre obras ou empresas não é porta aberta: é empréstimo
+registrado como fato nos dois lados, quem compartilhou o quê, com quem,
+quando e até quando, de forma assinada e verificável. Deve dar para
+reconstruir quem viu o quê.

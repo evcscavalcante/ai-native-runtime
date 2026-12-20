@@ -1,0 +1,399 @@
+{
+  "capacidade": "editor-2d",
+  "interpretacao": "sessao unica",
+  "casos": [
+    {
+      "id": "E1",
+      "recusas": [],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 3,
+        "area_disponivel": 77,
+        "sobreposicoes": [],
+        "fora_dos_limites": [],
+        "itens": {
+          "mesa": [
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          "cadeira": [
+            4,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E1.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "mesa 2x1 inserida em (1,1)",
+        "cadeira 1x1 inserida em (4,1)",
+        "sem intersecao entre mesa e cadeira",
+        "ocupada 2+1=3, disponivel 77",
+        "SVG gerado em ambientes/E1.svg com os dois objetos"
+      ]
+    },
+    {
+      "id": "E2",
+      "recusas": [],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 11,
+        "area_disponivel": 69,
+        "sobreposicoes": [
+          [
+            "mesa",
+            "sofa",
+            1
+          ]
+        ],
+        "fora_dos_limites": [],
+        "itens": {
+          "sofa": [
+            0,
+            0,
+            4,
+            2,
+            0
+          ],
+          "mesa": [
+            3,
+            1,
+            2,
+            2,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E2.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "sofa 4x2 em (0,0), mesa 2x2 em (3,1)",
+        "intersecao x3..4, y1..2, area 1",
+        "uniao 8+4-1=11, disponivel 69",
+        "SVG gerado em ambientes/E2.svg, sofa e mesa em laranja por sobreposicao"
+      ]
+    },
+    {
+      "id": "E3",
+      "recusas": [],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 3,
+        "area_disponivel": 77,
+        "sobreposicoes": [],
+        "fora_dos_limites": [],
+        "itens": {
+          "estante": [
+            9,
+            5,
+            1,
+            3,
+            90
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E3.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "estante 3x1 inserida em (7,0)",
+        "girada 90 graus: efetivo 1x3",
+        "movida para (9,5): 9+1=10, 5+3=8, dentro encostada nas bordas",
+        "ocupada 3, disponivel 77",
+        "SVG gerado em ambientes/E3.svg com retangulo 1x3 em (9,5)"
+      ]
+    },
+    {
+      "id": "E4",
+      "recusas": [],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 2,
+        "area_disponivel": 78,
+        "sobreposicoes": [],
+        "fora_dos_limites": [
+          "cama"
+        ],
+        "itens": {
+          "cama": [
+            8,
+            7,
+            3,
+            2,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E4.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "cama 3x2 inserida em (8,7), posicao fora nao e recusa",
+        "8+3=11>10 e 7+2=9>8: cama fora dos limites",
+        "recorte interno 2x1=2, area externa nao conta",
+        "ocupada 2, disponivel 78",
+        "SVG gerado em ambientes/E4.svg, cama em vermelho"
+      ]
+    },
+    {
+      "id": "E5",
+      "recusas": [],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 24,
+        "area_disponivel": 56,
+        "sobreposicoes": [
+          [
+            "r1",
+            "r2",
+            8
+          ],
+          [
+            "r1",
+            "r3",
+            12
+          ],
+          [
+            "r2",
+            "r3",
+            12
+          ]
+        ],
+        "fora_dos_limites": [],
+        "itens": {
+          "r1": [
+            0,
+            0,
+            4,
+            4,
+            0
+          ],
+          "r2": [
+            2,
+            0,
+            4,
+            4,
+            0
+          ],
+          "r3": [
+            1,
+            0,
+            4,
+            4,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E5.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "r1, r2, r3 de 4x4 em x=0,2,1",
+        "intersecoes 8, 12 e 12",
+        "uniao cobre x0..6, y0..4 = 24, sem dupla contagem",
+        "disponivel 56",
+        "SVG gerado em ambientes/E5.svg, os tres em laranja"
+      ]
+    },
+    {
+      "id": "E6",
+      "recusas": [],
+      "consulta": {
+        "area_total": 30,
+        "area_ocupada": 2,
+        "area_disponivel": 28,
+        "sobreposicoes": [],
+        "fora_dos_limites": [],
+        "itens": {
+          "mesa": [
+            3,
+            2,
+            1,
+            2,
+            90
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E6.svg",
+      "trajetoria": [
+        "ambiente 6x5 criado",
+        "mesa 2x1 inserida em (1,1)",
+        "estado salvo em arquivo",
+        "ambiente recuperado do arquivo, editavel",
+        "mesa movida para (3,2) e girada 90: efetivo 1x2",
+        "ocupada 2, disponivel 28",
+        "SVG gerado em ambientes/E6.svg com retangulo 1x2 em (3,2)"
+      ]
+    },
+    {
+      "id": "E7",
+      "recusas": [
+        {
+          "indice_operacao": 2,
+          "motivo": "dimensao do objeto deve ser positiva: comprimento 0"
+        },
+        {
+          "indice_operacao": 3,
+          "motivo": "dimensao do objeto deve ser positiva: largura -1"
+        },
+        {
+          "indice_operacao": 4,
+          "motivo": "objeto maior que o ambiente: largura 11 > 10"
+        },
+        {
+          "indice_operacao": 5,
+          "motivo": "objeto maior que o ambiente: comprimento 9 > 8"
+        },
+        {
+          "indice_operacao": 6,
+          "motivo": "id duplicado: ok"
+        },
+        {
+          "indice_operacao": 7,
+          "motivo": "rotacao deve ser multiplo de 90 graus: 45"
+        },
+        {
+          "indice_operacao": 8,
+          "motivo": "objeto inexistente: fantasma"
+        }
+      ],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 4,
+        "area_disponivel": 76,
+        "sobreposicoes": [],
+        "fora_dos_limites": [],
+        "itens": {
+          "ok": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E7.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "ok 2x2 inserido em (0,0)",
+        "sete entradas invalidas recusadas com motivo, estado valido intacto",
+        "ocupada 4, disponivel 76",
+        "SVG gerado em ambientes/E7.svg so com o objeto ok"
+      ]
+    },
+    {
+      "id": "E8",
+      "recusas": [
+        {
+          "indice_operacao": 0,
+          "motivo": "dimensao do ambiente deve ser positiva: largura 0"
+        },
+        {
+          "indice_operacao": 1,
+          "motivo": "dimensao do ambiente deve ser positiva: largura -5"
+        }
+      ],
+      "consulta": {
+        "area_total": 16,
+        "area_ocupada": 16,
+        "area_disponivel": 0,
+        "sobreposicoes": [],
+        "fora_dos_limites": [],
+        "itens": {
+          "cheio": [
+            0,
+            0,
+            4,
+            4,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E8.svg",
+      "trajetoria": [
+        "ambiente 0x8 recusado, ambiente -5x8 recusado",
+        "ambiente 4x4 criado",
+        "cheio 4x4 inserido encostado em todas as bordas, dentro",
+        "ocupada 16, disponivel 0",
+        "SVG gerado em ambientes/E8.svg"
+      ]
+    },
+    {
+      "id": "E9",
+      "recusas": [],
+      "consulta": {
+        "area_total": 80,
+        "area_ocupada": 12,
+        "area_disponivel": 68,
+        "sobreposicoes": [],
+        "fora_dos_limites": [],
+        "itens": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            2,
+            2,
+            0
+          ],
+          "c": [
+            0,
+            2,
+            2,
+            2,
+            0
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E9.svg",
+      "trajetoria": [
+        "ambiente 10x8 criado",
+        "a, b, c de 2x2 encostados nas bordas x=2 e y=2",
+        "intersecao de area zero nao e sobreposicao",
+        "ocupada 12, disponivel 68",
+        "SVG gerado em ambientes/E9.svg, nenhum em laranja"
+      ]
+    },
+    {
+      "id": "E10",
+      "recusas": [],
+      "consulta": {
+        "area_total": 25,
+        "area_ocupada": 1,
+        "area_disponivel": 24,
+        "sobreposicoes": [],
+        "fora_dos_limites": [
+          "sofa"
+        ],
+        "itens": {
+          "sofa": [
+            1,
+            4,
+            1,
+            4,
+            90
+          ]
+        }
+      },
+      "svg": "braco-c/ambientes/E10.svg",
+      "trajetoria": [
+        "ambiente 5x5 criado",
+        "sofa 4x1 inserido em (1,4), cabia",
+        "girado 90: efetivo 1x4 em (1,4), y+4=8>5, fora dos limites",
+        "recorte interno 1x1=1",
+        "ocupada 1, disponivel 24",
+        "SVG gerado em ambientes/E10.svg, sofa em vermelho"
+      ]
+    }
+  ]
+}

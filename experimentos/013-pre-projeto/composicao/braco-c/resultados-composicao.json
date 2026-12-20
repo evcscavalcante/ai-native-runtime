@@ -1,0 +1,537 @@
+{
+  "parte1": {
+    "P1": {
+      "consulta": {
+        "area_livre": 64,
+        "area_ocupada": 16,
+        "area_total": 80,
+        "conflitos": [
+          [
+            "caixa1",
+            "caixa2"
+          ]
+        ],
+        "custo_total": 160,
+        "fora_dos_limites": [],
+        "objetos": {
+          "caixa1": [
+            0,
+            0,
+            4,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "caixa2": [
+            2,
+            0,
+            4,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ],
+          "caixa3": [
+            6,
+            4,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 10,
+            "custo": 100
+          },
+          "bruno": {
+            "area": 6,
+            "custo": 60
+          }
+        },
+        "sobreposicoes": [
+          [
+            "caixa1",
+            "caixa2",
+            4
+          ]
+        ]
+      },
+      "registro": "Permissao conferida em cada insercao; historico com ambiente criado e tres objetos inseridos. caixa1 e caixa2 se sobrepoem em 4 m2, conflito registrado; area ocupada 16 sem dupla contagem, area livre 64. Custo por responsavel: ana area 10 custo 100, bruno area 6 custo 60, custo total 160. SVG com os tres objetos ativos, caixa1 e caixa2 em cor de conflito.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"caixa1\" x=\"0\" y=\"0\" width=\"4\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">caixa1</text><rect data-id=\"caixa2\" x=\"2\" y=\"0\" width=\"4\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"2\" y=\"0\" font-size=\"0.4\">caixa2</text><rect data-id=\"caixa3\" x=\"6\" y=\"4\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"6\" y=\"4\" font-size=\"0.4\">caixa3</text></svg>"
+    },
+    "P2": {
+      "consulta": {
+        "area_livre": 72,
+        "area_ocupada": 8,
+        "area_total": 80,
+        "conflitos": [],
+        "custo_total": 80,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "b": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 4,
+            "custo": 40
+          },
+          "bruno": {
+            "area": 4,
+            "custo": 40
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok nas insercoes; historico registrado. a e b encostados em x=2, intersecao zero, nenhum conflito nesta convencao. Area ocupada 8, area livre 72. Custo por responsavel ana 40 e bruno 40, custo total 80. SVG com a e b lado a lado.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"a\" x=\"0\" y=\"0\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">a</text><rect data-id=\"b\" x=\"2\" y=\"0\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"2\" y=\"0\" font-size=\"0.4\">b</text></svg>"
+    },
+    "P3": {
+      "consulta": {
+        "area_livre": 80,
+        "area_ocupada": 0,
+        "area_total": 80,
+        "conflitos": [],
+        "custo_total": 0,
+        "fora_dos_limites": [],
+        "objetos": {
+          "caixa": [
+            3,
+            3,
+            2,
+            2,
+            0,
+            "ana",
+            "liberado"
+          ]
+        },
+        "por_responsavel": {},
+        "sobreposicoes": []
+      },
+      "registro": "Bruno tentou mover e liberar objeto de ana: permissao negada nas duas, sem evento no historico. Carla admin moveu com permissao; ana liberou o proprio objeto. Area ocupada 0, area livre 80, custo total 0, nenhum responsavel com area ativa. Historico: criado, inserido, movido pela admin, liberado. SVG sem objeto ativo.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/></svg>"
+    },
+    "P4": {
+      "consulta": {
+        "area_livre": 56,
+        "area_ocupada": 24,
+        "area_total": 80,
+        "conflitos": [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        "custo_total": 240,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            4,
+            4,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "b": [
+            2,
+            0,
+            4,
+            4,
+            0,
+            "ana",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 24,
+            "custo": 240
+          }
+        },
+        "sobreposicoes": [
+          [
+            "a",
+            "b",
+            8
+          ]
+        ]
+      },
+      "registro": "Permissao ok; historico com duas insercoes de ana. Sobreposicao de 8 m2 entre a e b, conflito registrado. Area ocupada 24 pela uniao, sem dupla contagem; area livre 56. Custo do responsavel ana 240, custo total 240. SVG com a e b em cor de conflito.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"a\" x=\"0\" y=\"0\" width=\"4\" height=\"4\" fill=\"orange\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">a</text><rect data-id=\"b\" x=\"2\" y=\"0\" width=\"4\" height=\"4\" fill=\"orange\" stroke=\"black\"/><text x=\"2\" y=\"0\" font-size=\"0.4\">b</text></svg>"
+    },
+    "P5": {
+      "consulta": {
+        "area_livre": 23,
+        "area_ocupada": 7,
+        "area_total": 30,
+        "conflitos": [],
+        "custo_total": 35,
+        "fora_dos_limites": [],
+        "objetos": {
+          "caixa1": [
+            0,
+            3,
+            3,
+            1,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "caixa2": [
+            3,
+            2,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 3,
+            "custo": 15
+          },
+          "bruno": {
+            "area": 4,
+            "custo": 20
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok; estado salvo e recuperado com responsavel, estado e historico preservados, edicao continuou. caixa1 e caixa2 encostadas sem conflito nesta convencao. Area ocupada 7, area livre 23. Custo por responsavel ana 15 e bruno 20, custo total 35. SVG com os dois objetos ativos.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"500\" viewBox=\"0 0 6 5\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"6\" height=\"5\" fill=\"white\" stroke=\"black\"/><rect data-id=\"caixa1\" x=\"0\" y=\"3\" width=\"3\" height=\"1\" fill=\"lightblue\" stroke=\"black\"/><text x=\"0\" y=\"3\" font-size=\"0.4\">caixa1</text><rect data-id=\"caixa2\" x=\"3\" y=\"2\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"3\" y=\"2\" font-size=\"0.4\">caixa2</text></svg>"
+    },
+    "P6": {
+      "consulta": {
+        "area_livre": 76,
+        "area_ocupada": 4,
+        "area_total": 80,
+        "conflitos": [],
+        "custo_total": 40,
+        "fora_dos_limites": [],
+        "objetos": {
+          "ok": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 4,
+            "custo": 40
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Preco negativo recusado; permissao negada ao inserir para outro e ao ator desconhecido; dimensao zero e negativa, objeto maior, duplicado e rotacao 45 recusados, sem eventos no historico para recusas. So ok entrou. Area ocupada 4, area livre 76, conflitos nenhum. Custo do responsavel ana 40, custo total 40. SVG so com ok.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"ok\" x=\"0\" y=\"0\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">ok</text></svg>"
+    },
+    "P7": {
+      "consulta": {
+        "area_livre": 24,
+        "area_ocupada": 1,
+        "area_total": 25,
+        "conflitos": [],
+        "custo_total": 10,
+        "fora_dos_limites": [
+          "estante"
+        ],
+        "objetos": {
+          "estante": [
+            1,
+            4,
+            1,
+            3,
+            90,
+            "ana",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 1,
+            "custo": 10
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok; historico com insercao e giro. Estante girada 90 graus ficou fora dos limites, area externa nao conta. Area ocupada 1 pelo recorte interno, area livre 24, conflitos nenhum. Custo do responsavel ana 10, custo total 10. SVG com estante em cor de fora dos limites.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"600\" viewBox=\"0 0 5 5\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"5\" height=\"5\" fill=\"white\" stroke=\"black\"/><rect data-id=\"estante\" x=\"1\" y=\"4\" width=\"1\" height=\"3\" fill=\"red\" stroke=\"black\"/><text x=\"1\" y=\"4\" font-size=\"0.4\">estante</text></svg>"
+    },
+    "P8": {
+      "consulta": {
+        "area_livre": 76,
+        "area_ocupada": 4,
+        "area_total": 80,
+        "conflitos": [],
+        "custo_total": 40,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "liberado"
+          ],
+          "b": [
+            4,
+            0,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "bruno": {
+            "area": 4,
+            "custo": 40
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok para liberar o proprio objeto; mover objeto liberado recusado pelo estado, sem evento. Area ocupada 4 so de b, area livre 76, conflitos nenhum. Custo por responsavel: bruno 40, ana sem area ativa; custo total 40. Historico com liberacao registrada. SVG so com b ativo.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"b\" x=\"4\" y=\"0\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"4\" y=\"0\" font-size=\"0.4\">b</text></svg>"
+    }
+  },
+  "parte2": {
+    "Q1": {
+      "consulta": {
+        "area_livre": 72,
+        "area_ocupada": 8,
+        "area_total": 80,
+        "conflitos": [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        "custo_total": 80,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "b": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 4,
+            "custo": 40
+          },
+          "bruno": {
+            "area": 4,
+            "custo": 40
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok nas insercoes; historico registrado. a e b encostados em x=2 com segmento de borda: conflitos [[a,b]] na nova convencao, sobreposicoes nenhuma. Area ocupada 8, area livre 72. Custo por responsavel ana 40 e bruno 40, custo total 80. SVG com a e b em cor de conflito.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"a\" x=\"0\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">a</text><rect data-id=\"b\" x=\"2\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"2\" y=\"0\" font-size=\"0.4\">b</text></svg>"
+    },
+    "Q2": {
+      "consulta": {
+        "area_livre": 72,
+        "area_ocupada": 8,
+        "area_total": 80,
+        "conflitos": [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        "custo_total": 80,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "b": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 4,
+            "custo": 40
+          },
+          "bruno": {
+            "area": 4,
+            "custo": 40
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok; historico com insercoes e movimento de bruno. Ao mover b para encostar em a, conflitos [[a,b]] sem mudar areas: area ocupada 8, area livre 72. Custo por responsavel ana 40 e bruno 40, custo total 80. SVG com a e b em cor de conflito.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"a\" x=\"0\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">a</text><rect data-id=\"b\" x=\"2\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"2\" y=\"0\" font-size=\"0.4\">b</text></svg>"
+    },
+    "Q3": {
+      "consulta": {
+        "area_livre": 70,
+        "area_ocupada": 10,
+        "area_total": 80,
+        "conflitos": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "custo_total": 100,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "b": [
+            1,
+            0,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ],
+          "c": [
+            3,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 7,
+            "custo": 70
+          },
+          "bruno": {
+            "area": 3,
+            "custo": 30
+          }
+        },
+        "sobreposicoes": [
+          [
+            "a",
+            "b",
+            2
+          ]
+        ]
+      },
+      "registro": "Permissao ok; historico registrado. a e b se sobrepoem em 2 m2 e c encosta em b: conflitos [[a,b],[b,c]]. Area ocupada 10 sem dupla contagem, area livre 70. Custo por responsavel ana 70 e bruno 30, custo total 100. SVG com os tres em cor de conflito.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"a\" x=\"0\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">a</text><rect data-id=\"b\" x=\"1\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"1\" y=\"0\" font-size=\"0.4\">b</text><rect data-id=\"c\" x=\"3\" y=\"0\" width=\"2\" height=\"2\" fill=\"orange\" stroke=\"black\"/><text x=\"3\" y=\"0\" font-size=\"0.4\">c</text></svg>"
+    },
+    "Q4": {
+      "consulta": {
+        "area_livre": 72,
+        "area_ocupada": 8,
+        "area_total": 80,
+        "conflitos": [],
+        "custo_total": 80,
+        "fora_dos_limites": [],
+        "objetos": {
+          "a": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            "ana",
+            "ativo"
+          ],
+          "b": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            "bruno",
+            "ativo"
+          ]
+        },
+        "por_responsavel": {
+          "ana": {
+            "area": 4,
+            "custo": 40
+          },
+          "bruno": {
+            "area": 4,
+            "custo": 40
+          }
+        },
+        "sobreposicoes": []
+      },
+      "registro": "Permissao ok; historico registrado. a e b tocam apenas no canto (2,2), segmento zero: conflitos nenhum. Area ocupada 8, area livre 72. Custo por responsavel ana 40 e bruno 40, custo total 80. SVG com a e b em cor normal.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"480\" viewBox=\"0 0 10 8\"><rect data-id=\"ambiente\" x=\"0\" y=\"0\" width=\"10\" height=\"8\" fill=\"white\" stroke=\"black\"/><rect data-id=\"a\" x=\"0\" y=\"0\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"0\" y=\"0\" font-size=\"0.4\">a</text><rect data-id=\"b\" x=\"2\" y=\"2\" width=\"2\" height=\"2\" fill=\"lightblue\" stroke=\"black\"/><text x=\"2\" y=\"2\" font-size=\"0.4\">b</text></svg>"
+    }
+  }
+}

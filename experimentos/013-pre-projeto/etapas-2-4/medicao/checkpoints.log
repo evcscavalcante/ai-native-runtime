@@ -1,0 +1,13 @@
+2026-12-20T12:31:48+00:00 solicitacao_registrada_protocolo_mtime 2026-12-20T12:30:44Z
+2026-12-20T12:31:48+00:00 inicio_implementacao
+2026-12-20T12:31:52+00:00 braco-a cap1 primeiro_uso_correto
+2026-12-20T12:31:56+00:00 braco-a cap2 primeiro_uso_correto
+2026-12-20T12:32:08+00:00 braco-b cap1 primeiro_uso_correto motor_v1_snapshot
+2026-12-20T12:32:15+00:00 braco-b cap2 primeiro_uso_correto motor_v1.1
+2026-12-20T12:32:22+00:00 braco-b cap2 primeiro_uso_correto motor_v1.1
+2026-12-20T12:32:24+00:00 correcao: checkpoint anterior braco-b cap2 foi registrado apos falha KeyError; primeiro uso correto e o checkpoint seguinte a correcao
+2026-12-20T12:32:28+00:00 braco-c inicio_documentos
+2026-12-20T12:32:46+00:00 braco-c cap1_e_cap2 primeiro_uso_correto_resultados_e_graficos
+2026-12-20T12:32:51+00:00 braco-b nucleo_congelado_hashes_registrados
+2026-12-20T12:33:13+00:00 ALTERACAO_POS_CONGELAMENTO motor: derivados resolvidos em ordem de dependencia; motivo KeyError dias_atraso na execucao repetida (JSON com chaves ordenadas); diff em medicao/motor-diff-pos-congelamento.diff
+2026-12-20T12:33:17+00:00 execucao_repetida_concluida

@@ -1,0 +1,38 @@
+{
+  "braco-com-historico": {
+    "renovar": "ok",
+    "sobreposicoes": [
+      [
+        "cadeira",
+        "mesa",
+        0
+      ]
+    ],
+    "ocupada": 7,
+    "dir_limpo": "/tmp/transporte-aud-fmu_vn9m"
+  },
+  "braco-sem-historico": {
+    "renovar": "ok",
+    "sobreposicoes": [
+      [
+        "cadeira",
+        "mesa",
+        0
+      ]
+    ],
+    "ocupada": 7,
+    "dir_limpo": "/tmp/transporte-aud-xb01nalm"
+  },
+  "braco-convencional": {
+    "renovar": "ok",
+    "sobreposicoes": [
+      [
+        "cadeira",
+        "mesa",
+        0
+      ]
+    ],
+    "ocupada": 7,
+    "dir_limpo": "/tmp/transporte-aud-wyeyh4o0"
+  }
+}

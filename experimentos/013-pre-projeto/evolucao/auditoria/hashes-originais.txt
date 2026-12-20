@@ -1,0 +1,9 @@
+evolucao/originais/editor2d.cap.json: OK
+evolucao/originais/editor2d.py: OK
+evolucao/originais/emprestimos.cap.json: OK
+evolucao/originais/emprestimos.py: OK
+evolucao/originais/estado-editor-a.json: OK
+evolucao/originais/estado-editor-b.json: OK
+evolucao/originais/estado-emprestimos-a.json: OK
+evolucao/originais/estado-emprestimos-b.json: OK
+evolucao/originais/motor.py: OK

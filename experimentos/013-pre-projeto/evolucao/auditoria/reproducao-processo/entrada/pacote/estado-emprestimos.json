@@ -1,0 +1,46 @@
+{
+  "registros": {
+    "furadeira": {
+      "estado": "emprestado",
+      "com_quem": "ana",
+      "prazo": "2026-12-22"
+    },
+    "escada": {
+      "estado": "disponivel",
+      "com_quem": null,
+      "prazo": null
+    },
+    "projetor": {
+      "estado": "disponivel",
+      "com_quem": null,
+      "prazo": null
+    }
+  },
+  "historico": [
+    {
+      "tipo": "emprestimo",
+      "para": "bruno",
+      "prazo": "2026-12-18",
+      "data": "2026-12-15",
+      "registro": "escada",
+      "ator": "ana"
+    },
+    {
+      "tipo": "devolucao",
+      "de": "bruno",
+      "data": "2026-12-19",
+      "registro": "escada",
+      "ator": "bruno",
+      "dias_atraso": 1,
+      "atrasado": true
+    },
+    {
+      "tipo": "emprestimo",
+      "para": "ana",
+      "prazo": "2026-12-22",
+      "data": "2026-12-20",
+      "registro": "furadeira",
+      "ator": "bruno"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "braco": "reproducao-processo",
+  "veredito": {
+    "total": 24,
+    "ok": 24,
+    "falhas": []
+  },
+  "trajetoria": {
+    "total": 5,
+    "ok": 5,
+    "falhas": []
+  },
+  "integridade": {
+    "total": 7,
+    "ok": 7,
+    "falhas": []
+  }
+}

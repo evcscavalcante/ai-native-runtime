@@ -1,0 +1,86 @@
+{
+  "mudancas": [
+    {
+      "mudanca": "M1",
+      "bytes": 430,
+      "linhas": 22,
+      "arquivos": {
+        "capacidades/emprestimos.cap.json": {
+          "bytes": 430,
+          "linhas_add": 21,
+          "linhas_rem": 1
+        }
+      }
+    },
+    {
+      "mudanca": "M2",
+      "bytes": 70,
+      "linhas": 4,
+      "arquivos": {
+        "capacidades/emprestimos.cap.json": {
+          "bytes": 70,
+          "linhas_add": 2,
+          "linhas_rem": 2
+        }
+      }
+    },
+    {
+      "mudanca": "M3",
+      "bytes": 1087,
+      "linhas": 20,
+      "arquivos": {
+        "capacidades/editor2d.cap.json": {
+          "bytes": 71,
+          "linhas_add": 2,
+          "linhas_rem": 1
+        },
+        "motor.py": {
+          "bytes": 1016,
+          "linhas_add": 13,
+          "linhas_rem": 4
+        }
+      }
+    },
+    {
+      "mudanca": "M4",
+      "bytes": 1004,
+      "linhas": 28,
+      "arquivos": {
+        "capacidades/emprestimos.cap.json": {
+          "bytes": 185,
+          "linhas_add": 8,
+          "linhas_rem": 2
+        },
+        "estado-emprestimos.json": {
+          "bytes": 87,
+          "linhas_add": 5,
+          "linhas_rem": 0
+        },
+        "motor.py": {
+          "bytes": 732,
+          "linhas_add": 13,
+          "linhas_rem": 0
+        }
+      }
+    },
+    {
+      "mudanca": "M5",
+      "bytes": 409,
+      "linhas": 10,
+      "arquivos": {
+        "capacidades/editor2d.cap.json": {
+          "bytes": 38,
+          "linhas_add": 1,
+          "linhas_rem": 1
+        },
+        "motor.py": {
+          "bytes": 371,
+          "linhas_add": 8,
+          "linhas_rem": 0
+        }
+      }
+    }
+  ],
+  "total_bytes": 3000,
+  "total_linhas": 84
+}

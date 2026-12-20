@@ -1,0 +1,35 @@
+{
+  "braco-com-historico": {
+    "renovar": "ok",
+    "sobreposicoes": [
+      [
+        "cadeira",
+        "mesa",
+        0
+      ]
+    ],
+    "ocupada": 7
+  },
+  "braco-sem-historico": {
+    "renovar": "ok",
+    "sobreposicoes": [
+      [
+        "cadeira",
+        "mesa",
+        0
+      ]
+    ],
+    "ocupada": 7
+  },
+  "braco-convencional": {
+    "renovar": "ok",
+    "sobreposicoes": [
+      [
+        "cadeira",
+        "mesa",
+        0
+      ]
+    ],
+    "ocupada": 7
+  }
+}

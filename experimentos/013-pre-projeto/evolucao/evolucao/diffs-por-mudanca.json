@@ -1,0 +1,188 @@
+{
+  "braco-com-historico": [
+    {
+      "arquivos": [
+        "capacidades/emprestimos.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 24,
+      "linhas_rem": 3,
+      "bytes_add": 541,
+      "bytes_rem": 109,
+      "bytes_alterados": 650,
+      "mudanca": "M1"
+    },
+    {
+      "arquivos": [
+        "capacidades/emprestimos.cap.json"
+      ],
+      "linhas_add": 2,
+      "linhas_rem": 2,
+      "bytes_add": 35,
+      "bytes_rem": 35,
+      "bytes_alterados": 70,
+      "mudanca": "M2"
+    },
+    {
+      "arquivos": [
+        "capacidades/editor2d.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 19,
+      "linhas_rem": 6,
+      "bytes_add": 940,
+      "bytes_rem": 243,
+      "bytes_alterados": 1183,
+      "mudanca": "M3"
+    },
+    {
+      "arquivos": [
+        "capacidades/emprestimos.cap.json",
+        "estado-emprestimos.json",
+        "migrar_estado.py",
+        "motor.py"
+      ],
+      "linhas_add": 73,
+      "linhas_rem": 3,
+      "bytes_add": 2556,
+      "bytes_rem": 62,
+      "bytes_alterados": 2618,
+      "mudanca": "M4"
+    },
+    {
+      "arquivos": [
+        "capacidades/editor2d.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 11,
+      "linhas_rem": 4,
+      "bytes_add": 515,
+      "bytes_rem": 175,
+      "bytes_alterados": 690,
+      "mudanca": "M5"
+    }
+  ],
+  "braco-sem-historico": [
+    {
+      "arquivos": [
+        "capacidades/emprestimos.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 24,
+      "linhas_rem": 1,
+      "bytes_add": 535,
+      "bytes_rem": 19,
+      "bytes_alterados": 554,
+      "mudanca": "M1"
+    },
+    {
+      "arquivos": [
+        "capacidades/emprestimos.cap.json"
+      ],
+      "linhas_add": 2,
+      "linhas_rem": 2,
+      "bytes_add": 35,
+      "bytes_rem": 35,
+      "bytes_alterados": 70,
+      "mudanca": "M2"
+    },
+    {
+      "arquivos": [
+        "capacidades/editor2d.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 15,
+      "linhas_rem": 5,
+      "bytes_add": 741,
+      "bytes_rem": 220,
+      "bytes_alterados": 961,
+      "mudanca": "M3"
+    },
+    {
+      "arquivos": [
+        "capacidades/emprestimos.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 19,
+      "linhas_rem": 2,
+      "bytes_add": 931,
+      "bytes_rem": 39,
+      "bytes_alterados": 970,
+      "mudanca": "M4"
+    },
+    {
+      "arquivos": [
+        "capacidades/editor2d.cap.json",
+        "motor.py"
+      ],
+      "linhas_add": 10,
+      "linhas_rem": 1,
+      "bytes_add": 472,
+      "bytes_rem": 19,
+      "bytes_alterados": 491,
+      "mudanca": "M5"
+    }
+  ],
+  "braco-convencional": [
+    {
+      "arquivos": [
+        "../FUNCIONAL.md",
+        "emprestimos.py"
+      ],
+      "linhas_add": 33,
+      "linhas_rem": 3,
+      "bytes_add": 1681,
+      "bytes_rem": 207,
+      "bytes_alterados": 1888,
+      "mudanca": "M1"
+    },
+    {
+      "arquivos": [
+        "../FUNCIONAL.md",
+        "emprestimos.py"
+      ],
+      "linhas_add": 6,
+      "linhas_rem": 2,
+      "bytes_add": 330,
+      "bytes_rem": 99,
+      "bytes_alterados": 429,
+      "mudanca": "M2"
+    },
+    {
+      "arquivos": [
+        "../FUNCIONAL.md",
+        "editor2d.py"
+      ],
+      "linhas_add": 12,
+      "linhas_rem": 2,
+      "bytes_add": 754,
+      "bytes_rem": 146,
+      "bytes_alterados": 900,
+      "mudanca": "M3"
+    },
+    {
+      "arquivos": [
+        "../FUNCIONAL.md",
+        "emprestimos.py"
+      ],
+      "linhas_add": 21,
+      "linhas_rem": 4,
+      "bytes_add": 1209,
+      "bytes_rem": 252,
+      "bytes_alterados": 1461,
+      "mudanca": "M4"
+    },
+    {
+      "arquivos": [
+        "../FUNCIONAL.md",
+        "editor2d.py"
+      ],
+      "linhas_add": 15,
+      "linhas_rem": 1,
+      "bytes_add": 700,
+      "bytes_rem": 64,
+      "bytes_alterados": 764,
+      "mudanca": "M5"
+    }
+  ]
+}

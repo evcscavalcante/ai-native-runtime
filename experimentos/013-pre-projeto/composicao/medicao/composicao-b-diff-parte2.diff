@@ -1,0 +1,31 @@
+--- medicao/composicao-b-antes-parte2.py	2026-12-20 13:09:15.666925332 +0000
++++ braco-b/composicao.py	2026-12-20 13:09:33.968925329 +0000
+@@ -221,6 +221,19 @@
+                 ih = min(ay + ah, by + bh) - max(ay, by)
+                 if iw > 0 and ih > 0:
+                     sobreposicoes.append([a, b, iw * ih])
++        conflitos = [[a, b] for a, b, _ in sobreposicoes]
++        if self.capacidade.get("convencao") == "encostado_conflito":
++            for i, a in enumerate(ids):
++                for b in ids[i + 1:]:
++                    ax, ay, aw, ah = ativos[a]
++                    bx, by, bw, bh = ativos[b]
++                    encosta_x = (ax + aw == bx or bx + bw == ax) and \
++                        min(ay + ah, by + bh) - max(ay, by) > 0
++                    encosta_y = (ay + ah == by or by + bh == ay) and \
++                        min(ax + aw, bx + bw) - max(ax, bx) > 0
++                    if encosta_x or encosta_y:
++                        conflitos.append([a, b])
++            conflitos.sort()
+         fora = sorted(id for id, (x, y, w, h) in ativos.items()
+                       if x < 0 or y < 0 or x + w > largura
+                       or y + h > comprimento)
+@@ -264,7 +277,7 @@
+                 "area_livre": _num(total - ocupada),
+                 "custo_total": _num(ocupada * preco),
+                 "sobreposicoes": sobreposicoes,
+-                "conflitos": [[a, b] for a, b, _ in sobreposicoes],
++                "conflitos": conflitos,
+                 "fora_dos_limites": fora, "por_responsavel": por_resp,
+                 "objetos": objetos,
+                 "historico_tipos": [e["tipo"] for e in

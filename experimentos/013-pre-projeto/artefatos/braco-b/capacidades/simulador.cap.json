@@ -1,0 +1,1 @@
+{"calculo":{"derivados":{"juros":"final - total_aportes","saldo_final":"final","total_aportes":"inicial + mensal * meses"},"entradas":{"inicial":{"minimo":0},"mensal":{"minimo":0},"meses":{"inteiro":true,"minimo":0},"taxa":{"minimo":0}},"grafico":true,"inicial":"inicial","passos":"meses","recorrencia":"anterior * (1 + taxa) + mensal"},"id":"simulador-financeiro","versao":"1.0.0"}

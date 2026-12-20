@@ -1,0 +1,36 @@
+--- medicao/motor-congelado-antes-correcao.py	2026-12-20 12:33:09.817153588 +0000
++++ braco-b/motor.py	2026-12-20 12:33:12.042225956 +0000
+@@ -80,15 +80,24 @@
+                     {"resultado": "recusado", "motivo": motivo})
+     t.append("guarda ok")
+     derivados = {}
+-    for nome, regra in op.get("derivados", {}).items():
+-        if regra["tipo"] == "diferenca_datas":
+-            de = _resolver(regra["de"], args, registro)
+-            ate = _resolver(regra["ate"], args, registro)
+-            valor = (date.fromisoformat(ate)
+-                     - date.fromisoformat(de)).days
+-            derivados[nome] = max(valor, regra.get("minimo", valor))
+-        elif regra["tipo"] == "maior_que":
+-            derivados[nome] = derivados[regra["campo"]] > regra["valor"]
++    pendentes = dict(op.get("derivados", {}))
++    while pendentes:
++        progresso = False
++        for nome, regra in list(pendentes.items()):
++            if regra["tipo"] == "diferenca_datas":
++                de = _resolver(regra["de"], args, registro)
++                ate = _resolver(regra["ate"], args, registro)
++                valor = (date.fromisoformat(ate)
++                         - date.fromisoformat(de)).days
++                derivados[nome] = max(valor, regra.get("minimo", valor))
++            elif regra["tipo"] == "maior_que":
++                if regra["campo"] not in derivados:
++                    continue
++                derivados[nome] = derivados[regra["campo"]] > regra["valor"]
++            del pendentes[nome]
++            progresso = True
++        if not progresso:
++            raise ValueError(f"derivados sem resolucao: {list(pendentes)}")
+     if derivados:
+         t.append(f"derivados calculados: {derivados}")
+     evento = {k: _resolver(v, args, registro)

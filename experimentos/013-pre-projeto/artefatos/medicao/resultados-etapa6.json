@@ -1,0 +1,106 @@
+{
+  "a": {
+    "execucoes": 50,
+    "veredito_ok": 50,
+    "trajetoria_completa": 50,
+    "erros_silenciosos": 0,
+    "detalhes_erros": [],
+    "duracao_total_s": 0.0188,
+    "duracao_media_suite_s": 0.0038
+  },
+  "b": {
+    "execucoes": 50,
+    "veredito_ok": 50,
+    "trajetoria_completa": 50,
+    "erros_silenciosos": 0,
+    "detalhes_erros": [],
+    "duracao_total_s": 0.0388,
+    "duracao_media_suite_s": 0.0078
+  },
+  "c": {
+    "execucoes": 10,
+    "veredito_ok": 10,
+    "trajetoria_completa": 8,
+    "erros_silenciosos": 0,
+    "detalhes": [
+      {
+        "id": "E1",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E2",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": false
+      },
+      {
+        "id": "E3",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E4",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E5",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": false
+      },
+      {
+        "id": "E6",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E7",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E8",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E9",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      },
+      {
+        "id": "E10",
+        "veredito": true,
+        "erros": [],
+        "erro_silencioso": [],
+        "trajetoria_completa": true
+      }
+    ]
+  },
+  "b_instrumentacao": {
+    "execucoes_registradas": 310,
+    "model_calls": 0,
+    "network_calls": 0,
+    "motor_versoes": [
+      "1.2.0"
+    ]
+  }
+}

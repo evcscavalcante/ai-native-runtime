@@ -1,0 +1,974 @@
+{
+  "braco-a": {
+    "repeticoes": 5,
+    "tempo_medio_suite_s": 0.001982824000015171,
+    "rodadas": [
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ]
+    ]
+  },
+  "braco-b": {
+    "repeticoes": 5,
+    "tempo_medio_suite_s": 0.005240240200009794,
+    "rodadas": [
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ],
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ]
+    ],
+    "instrumentacao": {
+      "execucoes_registradas": 80,
+      "model_calls_total": 0,
+      "network_calls_total": 0,
+      "motor_versoes": [
+        "1.1.0"
+      ]
+    }
+  },
+  "braco-c": {
+    "repeticoes": 1,
+    "nota": "interpretacao unica por cenario; repetir custaria nova inferencia",
+    "rodadas": [
+      [
+        {
+          "id": "E1-normal",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E2-ja-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E3-devolucao-atraso",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E4-sem-permissao",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E5-devolve-e-reempresta",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "E6-devolver-nao-emprestado",
+          "capacidade": "emprestimos",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S1-normal",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S2-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S3-negativa",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S4-valor-alto",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        },
+        {
+          "id": "S5-taxa-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": false
+        },
+        {
+          "id": "S6-meses-zero",
+          "capacidade": "simulador",
+          "veredito": true,
+          "erros": [],
+          "trajetoria_completa": true
+        }
+      ]
+    ]
+  }
+}

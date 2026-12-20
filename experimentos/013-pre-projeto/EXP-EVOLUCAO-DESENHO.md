@@ -62,3 +62,18 @@ volume e não custo financeiro. Resultado negativo é resultado: se sem
 histórico custar muito mais, a estrutura atual não preserva conhecimento
 suficiente, e a investigação volta para a menor representação que
 preserva.
+
+## Cuidado de equidade registrado em 2026-12-20
+
+O braço convencional recebe as mesmas informações funcionais disponíveis
+nos demais braços, para a comparação não favorecer artificialmente a
+arquitetura investigada. Se a capacidade persistida carrega descrição,
+regras, convenções e histórico de decisões, o código convencional recebe
+equivalente funcional disso, documentação e registro de decisões
+incluídos, e o custo de produzir e manter essa documentação entra na
+conta dos dois lados. O que se mede é preservação de conhecimento
+computacional, não vantagem de documentação escondida.
+
+Desenho considerado suficiente para a próxima etapa. Nenhum requisito,
+ferramenta ou discussão teórica nova antes da execução. Quando o
+proprietário decidir retomar, é hora de medir.

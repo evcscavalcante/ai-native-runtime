@@ -1,0 +1,95 @@
+ {originais => braco-sem-historico/pacote}/motor.py | 38 +++++++++++++++++++---
+ 1 file changed, 34 insertions(+), 4 deletions(-)
+diff --git a/originais/motor.py b/braco-sem-historico/pacote/motor.py
+index 55c4f1c..dcc219d 100644
+--- a/originais/motor.py
++++ b/braco-sem-historico/pacote/motor.py
+@@ -68,6 +68,16 @@ def executar(capacidade, caminho_estado, caminho_log, operacao,
+     else:
+         estado = {"registros": json.loads(json.dumps(
+             capacidade["registros_iniciais"])), "historico": []}
++    # Migracao do estado existente: registros iniciais declarados na
++    # capacidade e ausentes no estado sao adicionados (sem sobrescrever
++    # registros nem historico). Persistida junto com a primeira
++    # operacao bem-sucedida; recusa nao escreve o arquivo.
++    for rid, inicial in capacidade.get("registros_iniciais",
++                                       {}).items():
++        if rid not in estado["registros"]:
++            estado["registros"][rid] = json.loads(json.dumps(inicial))
++            t.append("migracao: registro inicial adicionado ao "
++                     f"estado existente: {rid}")
+     registro = estado["registros"].get(registro_id)
+     if registro is None:
+         return _fim(caminho_log, capacidade, operacao, t,
+@@ -79,6 +89,8 @@ def executar(capacidade, caminho_estado, caminho_log, operacao,
+         return _fim(caminho_log, capacidade, operacao, t,
+                     {"resultado": "recusado", "motivo": motivo})
+     t.append("guarda ok")
++    if op.get("trajetoria"):
++        t.append(op["trajetoria"])
+     derivados = {}
+     pendentes = dict(op.get("derivados", {}))
+     while pendentes:
+@@ -231,10 +243,12 @@ def _caixas(retangulos):
+     return caixas
+ 
+ 
+-def _analise_plano(plano, retangulos):
++def _analise_plano(plano, retangulos, encostado_conflito=False):
+     """Geometria generica de retangulos num plano: sobreposicoes com
+     area de intersecao, fora dos limites e area da uniao recortada ao
+-    plano, sem dupla contagem. Nenhum nome de dominio."""
++    plano, sem dupla contagem. Nenhum nome de dominio. Se a capacidade
++    declarar encostado_conflito, compartilhar trecho de borda entra em
++    sobreposicoes com area 0 (toque so de canto nao entra)."""
+     largura, comprimento = plano["largura"], plano["comprimento"]
+     caixas = _caixas(retangulos)
+     sobreposicoes = []
+@@ -247,6 +261,9 @@ def _analise_plano(plano, retangulos):
+             ih = min(ay + ah, by + bh) - max(ay, by)
+             if iw > 0 and ih > 0:
+                 sobreposicoes.append([a, b, iw * ih])
++            elif encostado_conflito and ((iw == 0 and ih > 0)
++                                         or (ih == 0 and iw > 0)):
++                sobreposicoes.append([a, b, 0])
+     fora = sorted(id for id, (x, y, w, h) in caixas.items()
+                   if x < 0 or y < 0 or x + w > largura
+                   or y + h > comprimento)
+@@ -374,6 +391,15 @@ def executar_plano(capacidade, caminho_estado, caminho_log, operacao,
+         return concluir({"resultado": "ok"},
+                         {"tipo": "retangulo_girado", "id": args["id"],
+                          "rotacao": args["rotacao"]})
++    if operacao == "remover":
++        if args["id"] not in retangulos:
++            return recusar(f"remocao recusada, retangulo inexistente: "
++                           f"{args['id']}")
++        del retangulos[args["id"]]
++        t.append(f"retangulo removido (remocao): {args['id']}")
++        return concluir({"resultado": "ok"},
++                        {"tipo": "retangulo_removido",
++                         "operacao": "remover", "id": args["id"]})
+     if operacao == "salvar":
+         t.append("estado salvo em arquivo")
+         return concluir({"resultado": "ok"})
+@@ -382,7 +408,9 @@ def executar_plano(capacidade, caminho_estado, caminho_log, operacao,
+         return _fim(caminho_log, capacidade, operacao, t,
+                     {"resultado": "ok"})
+     if operacao == "consultar":
+-        analise = _analise_plano(plano, retangulos)
++        analise = _analise_plano(
++            plano, retangulos,
++            config.get("encostado_eh_conflito", False))
+         t.append(f"sobreposicoes={analise['sobreposicoes']} "
+                  f"fora={analise['fora_dos_limites']} "
+                  f"ocupada={analise['area_ocupada']} "
+@@ -390,7 +418,9 @@ def executar_plano(capacidade, caminho_estado, caminho_log, operacao,
+         return _fim(caminho_log, capacidade, operacao, t,
+                     {"resultado": "ok", **analise})
+     if operacao == "renderizar" and config.get("renderizar"):
+-        analise = _analise_plano(plano, retangulos)
++        analise = _analise_plano(
++            plano, retangulos,
++            config.get("encostado_eh_conflito", False))
+         t.append("SVG gerado com retangulos posicionados e girados")
+         return _fim(caminho_log, capacidade, operacao, t,
+                     {"resultado": "ok",

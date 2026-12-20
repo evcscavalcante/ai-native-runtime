@@ -1,0 +1,23 @@
+2026-12-20T12:31:48+00:00 solicitacao_registrada_protocolo_mtime 2026-12-20T12:30:44Z
+2026-12-20T12:31:48+00:00 inicio_implementacao
+2026-12-20T12:31:52+00:00 braco-a cap1 primeiro_uso_correto
+2026-12-20T12:31:56+00:00 braco-a cap2 primeiro_uso_correto
+2026-12-20T12:32:08+00:00 braco-b cap1 primeiro_uso_correto motor_v1_snapshot
+2026-12-20T12:32:15+00:00 braco-b cap2 primeiro_uso_correto motor_v1.1
+2026-12-20T12:32:22+00:00 braco-b cap2 primeiro_uso_correto motor_v1.1
+2026-12-20T12:32:24+00:00 correcao: checkpoint anterior braco-b cap2 foi registrado apos falha KeyError; primeiro uso correto e o checkpoint seguinte a correcao
+2026-12-20T12:32:28+00:00 braco-c inicio_documentos
+2026-12-20T12:32:46+00:00 braco-c cap1_e_cap2 primeiro_uso_correto_resultados_e_graficos
+2026-12-20T12:32:51+00:00 braco-b nucleo_congelado_hashes_registrados
+2026-12-20T12:33:13+00:00 ALTERACAO_POS_CONGELAMENTO motor: derivados resolvidos em ordem de dependencia; motivo KeyError dias_atraso na execucao repetida (JSON com chaves ordenadas); diff em medicao/motor-diff-pos-congelamento.diff
+2026-12-20T12:33:17+00:00 execucao_repetida_concluida
+
+--- etapa 6: incorporacao da terceira capacidade (editor visual 2D) ---
+2026-12-20T12:49:03Z inicio etapa 6; hash motor confirmado 7f1eb26737026ef483ffedd8e8b9dd645184c66cad438fb1012fe7fca721f385 (confere com o vigente publicado); snapshot em medicao/motor-antes-etapa6.py
+2026-12-20T12:49:19Z casos de aceitacao etapa 6 registrados antes do codigo (10 casos, calculo manual)
+2026-12-20T12:49:28Z braco A editor2d primeiro uso correto (smoke E2)
+2026-12-20T12:49:38Z braco B editor2d primeiro uso correto (smoke E2), motor estendido com primitiva generica de plano
+2026-12-20T12:49:57Z braco C editor2d interpretacao dos 10 casos concluida (sessao unica)
+2026-12-20T12:50:17Z suite etapa 6 executada: A 50/50, B 50/50, C 10/10 veredito; regressao cap1/cap2 no motor 1.2.0 ok
+2026-12-20T12:50:21Z correcao do checkpoint anterior: primeira tentativa de regressao falhou por argumento faltante no smoke (hoje), nao no motor; regressao refeita ok, cap1 emprestar/devolver com atraso e cap2 calculo no motor 1.2.0
+2026-12-20T12:50:49Z etapa 6 concluida: relatorio e medicao escritos; classificacao alteracoes extensas embora genericas

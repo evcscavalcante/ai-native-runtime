@@ -1,0 +1,63 @@
+{
+  "ambiente": {
+    "largura": 10,
+    "comprimento": 8
+  },
+  "objetos": {
+    "mesa": {
+      "largura": 2,
+      "comprimento": 1,
+      "x": 1,
+      "y": 1,
+      "rotacao": 0
+    },
+    "cadeira": {
+      "largura": 1,
+      "comprimento": 1,
+      "x": 3,
+      "y": 1,
+      "rotacao": 0
+    },
+    "armario": {
+      "largura": 2,
+      "comprimento": 2,
+      "x": 6,
+      "y": 5,
+      "rotacao": 0
+    }
+  },
+  "historico": [
+    {
+      "tipo": "ambiente_criado",
+      "largura": 10,
+      "comprimento": 8
+    },
+    {
+      "tipo": "objeto_inserido",
+      "id": "mesa",
+      "largura": 2,
+      "comprimento": 1,
+      "x": 1,
+      "y": 1,
+      "rotacao": 0
+    },
+    {
+      "tipo": "objeto_inserido",
+      "id": "cadeira",
+      "largura": 1,
+      "comprimento": 1,
+      "x": 3,
+      "y": 1,
+      "rotacao": 0
+    },
+    {
+      "tipo": "objeto_inserido",
+      "id": "armario",
+      "largura": 2,
+      "comprimento": 2,
+      "x": 6,
+      "y": 5,
+      "rotacao": 0
+    }
+  ]
+}
